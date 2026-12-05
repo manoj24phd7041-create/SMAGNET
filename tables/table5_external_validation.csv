@@ -1,0 +1,32 @@
+Model,Dataset,Acc %,Macro-F1 %,ECE %,n images,dupes removed
+ConvNeXt-T,Nickparvar,79.46,68.12,20.49,336,1264
+DeiT-S,Nickparvar,75.60,63.32,23.54,336,1264
+EffNetB0-GAP,Nickparvar,80.36 ± 1.36,67.89 ± 2.25,16.57 ± 1.99,336,1264
+EffNetB0-GAP+MRIaug,Nickparvar,78.87 ± 1.79,66.88 ± 3.80,17.88 ± 2.42,336,1264
+EffNetB0+NTXent,Nickparvar,79.27 ± 1.64,66.68 ± 1.70,16.73 ± 0.62,336,1264
+MAGT-Net,Nickparvar,75.50 ± 2.60,62.67 ± 2.20,19.83 ± 3.18,336,1264
+MobileNetV3-L,Nickparvar,72.92,63.69,23.64,336,1264
+ResNet50,Nickparvar,82.14,72.78,15.25,336,1264
+SMAG-Bonly,Nickparvar,62.80,56.39,24.09,336,1264
+SMAG-Bstage2,Nickparvar,60.42,49.67,32.08,336,1264
+SMAG-Bstage4,Nickparvar,68.75,56.42,23.61,336,1264
+SMAG-M1,Nickparvar,68.25 ± 4.18,58.40 ± 3.61,25.35 ± 4.17,336,1264
+SMAG-M2,Nickparvar,69.25 ± 2.39,57.78 ± 2.80,24.55 ± 0.59,336,1264
+SMAG-M3,Nickparvar,73.71 ± 3.83,61.04 ± 4.12,20.04 ± 3.69,336,1264
+SMAG-M4,Nickparvar,76.69 ± 1.98,63.47 ± 2.15,18.06 ± 0.92,336,1264
+SMAG-M4+MRIaug,Nickparvar,76.09 ± 4.96,64.38 ± 5.49,18.63 ± 4.96,336,1264
+SMAG-aug-bias,Nickparvar,66.67,56.90,24.70,336,1264
+SMAG-aug-geo,Nickparvar,68.75,57.25,24.46,336,1264
+SMAG-aug-rician,Nickparvar,76.79,65.48,18.44,336,1264
+SMAG-avg,Nickparvar,73.81,60.14,20.64,336,1264
+SMAG-concat,Nickparvar,69.35,57.85,23.40,336,1264
+SMAG-k4,Nickparvar,76.49,64.69,17.75,336,1264
+SMAG-k8,Nickparvar,77.08,64.78,17.15,336,1264
+SMAG-noCL,Nickparvar,68.85 ± 6.01,58.11 ± 5.21,25.79 ± 5.33,336,1264
+SMAG-noCL+MRIaug,Nickparvar,74.11 ± 3.22,63.80 ± 3.15,22.00 ± 3.61,336,1264
+SMAG-supcon,Nickparvar,77.08,63.78,18.78,336,1264
+SMAG-w0,Nickparvar,78.57,66.23,18.05,336,1264
+SMAG-w1,Nickparvar,76.79,64.08,17.37,336,1264
+Swin-T,Nickparvar,82.74,72.55,17.16,336,1264
+TruncEffNet-GAP,Nickparvar,68.65 ± 2.23,56.98 ± 0.91,26.74 ± 2.05,336,1264
+VGG16,Nickparvar,71.73,60.57,25.30,336,1264

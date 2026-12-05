@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering
+\caption{Grad-CAM faithfulness (deletion AUC: lower is better; insertion AUC: higher is better) and overlap with BRISC masks if available.}
+\label{tab:table8_gradcam_faithfulness}
+\begin{tabular}{lcccccc}
+\hline
+Model & deletion\_auc & insertion\_auc & cam\_mass\_in\_tumor & iou\_at\_0p5 & pointing\_game & n\_images & n\_masked \\ \hline
+SMAG-M4 & 0.476 & 0.6697 & 0.0454 & 0.0801 & 0.1637 & 200.0 & 171.0 \\
+EffNetB0-GAP & 0.4402 & 0.8734 & 0.1352 & 0.191 & 0.345 & 200.0 & 171.0 \\
+MAGT-Net & 0.4696 & 0.8345 & 0.0714 & 0.1303 & 0.3392 & 200.0 & 171.0 \\
+SMAG-M1 & 0.4456 & 0.654 & 0.0644 & 0.1123 & 0.2398 & 200.0 & 171.0 \\
+\hline
+\end{tabular}
+\end{table}

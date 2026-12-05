@@ -1,0 +1,6 @@
+,Train,Int.Val,Test,Total
+Glioma,1032,115,254,1401
+Meningioma,1196,133,306,1635
+No Tumor,961,106,140,1207
+Pituitary,1311,146,300,1757
+Total,4500,500,1000,6000

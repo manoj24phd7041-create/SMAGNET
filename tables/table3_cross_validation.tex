@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\caption{5-fold CV on the 5000-image training pool (15 epochs, last-epoch weights).}
+\label{tab:table3_cross_validation}
+\begin{tabular}{lccccc}
+\hline
+Model & Acc \% (CV) & Macro-F1 \% (CV) & AUC (CV) & folds & Δacc vs SMAG-M4 (pp) & corrected-t p \\ \hline
+EffNetB0-GAP & 98.84 $\pm$ 0.37 & 98.86 $\pm$ 0.36 & 0.9995 $\pm$ 0.0003 & 5 & -0.68 & 0.0173 \\
+MAGT-Net & 99.00 $\pm$ 0.51 & 99.01 $\pm$ 0.51 & 0.9995 $\pm$ 0.0004 & 5 & -0.84 & 0.0296 \\
+SMAG-M1 & 98.38 $\pm$ 0.33 & 98.40 $\pm$ 0.33 & 0.9991 $\pm$ 0.0004 & 5 & -0.22 & 0.2415 \\
+SMAG-M4 & 98.16 $\pm$ 0.26 & 98.19 $\pm$ 0.25 & 0.9989 $\pm$ 0.0004 & 5 & — & — \\
+SMAG-noCL+MRIaug & 98.92 $\pm$ 0.65 & 98.96 $\pm$ 0.62 & 0.9992 $\pm$ 0.0008 & 5 & -0.76 & 0.0528 \\
+\hline
+\end{tabular}
+\end{table}
